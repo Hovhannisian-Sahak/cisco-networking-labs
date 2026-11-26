@@ -1,114 +1,138 @@
 # Cisco Networking Labs
 
-A practical networking portfolio built with **Cisco Packet Tracer**, focused on designing, configuring, and troubleshooting routed and switched networks.
+A hands-on networking portfolio documenting practical work with **Cisco Packet Tracer**. This repository brings together 36 topic folders covering network fundamentals, Layer 2 switching, IPv4/IPv6 routing, routing protocols, redundancy, infrastructure services, network security, tunneling, monitoring, and traffic management.
 
-This repository contains hands-on labs that progress from basic connectivity and IPv4 addressing to enterprise switching, dynamic routing, redundancy, network services, security, and traffic management.
+The labs are organized as Packet Tracer `.pkt` projects. The goal is to practice network design, device configuration, verification, and troubleshooting while building a structured reference of networking exercises.
 
-## Repository at a glance
+## Repository overview
 
-- **Platform:** Cisco Packet Tracer
-- **Lab collection:** 32 topic folders
-- **Project format:** Packet Tracer `.pkt` files
-- **Coverage:** Network fundamentals, switching, routing, infrastructure services, security, and QoS
-- **Documentation:** One central README catalog; lab files remain organized in their topic folders.
+| Item | Details |
+|---|---|
+| Platform | Cisco Packet Tracer |
+| Lab folders | 36 |
+| Project format | `.pkt` |
+| Main areas | Fundamentals, switching, routing, services, security, operations |
+| Documentation | This README is the central lab index |
 
 ## Lab catalog
 
-The catalog is grouped by technical area to make it easier to navigate. Each link opens the corresponding folder, where the Packet Tracer project files are stored.
+Open a topic folder to view its Packet Tracer project files. The file names below reflect the repository's current contents.
 
-### 1. Networking fundamentals
+### 1. Fundamentals and basic connectivity
 
-| # | Lab | Topics / exercises | Files |
+| # | Lab | Topics practiced | Project files |
 |---:|---|---|---|
-| 01 | Packet Tracer Introduction | Packet Tracer environment and simulation workflow | [Lab files](labs/01-packet-tracer-introduction/) |
-| 02 | Connecting Devices | Connecting network devices and basic router configuration | [Lab files](labs/02-connecting-devices/) |
-| 03 | OSI Model | OSI layers and packet communication concepts | [Lab files](labs/03-osi-model/) |
-| 04 | IPv4 Addresses | IPv4 addressing fundamentals | [Lab files](labs/04-ipv4-addresses/) |
-| 05 | Ethernet LAN Switching | Ethernet frames and Layer 2 switching | [Lab files](labs/05-ethernet-lan-switching/) |
-| 06 | Configuring Static Routes | Static routes and inter-network connectivity | [Lab files](labs/06-static-routes/) |
-| 07 | Basic Device Security | Router security, local credentials, and password configuration | [Lab files](labs/07-basic-device-security/) |
-| 08 | Interface Configuration | Interface setup and configuration | [Lab files](labs/08-interface-configuration/) |
-| 09 | Troubleshooting Static Routes | Diagnosing and correcting static-routing problems | [Lab files](labs/09-troubleshooting-static-routes/) |
-| 10 | Life of a Packet | Packet forwarding and the path traffic takes through a network | [Lab files](labs/10-life-of-packet/) |
-| 11 | VLSM | Variable Length Subnet Masking and address allocation | [Lab files](labs/11-VLSM/) |
+| 01 | [Packet Tracer Introduction](labs/01-packet-tracer-introduction/) | Packet Tracer workspace and simulation workflow | `Packet Tracer Introduction.pkt` |
+| 02 | [Connecting Devices](labs/02-connecting-devices/) | Connecting network devices and initial router setup | `Connecting Devices.pkt`; `Basic Router Security Configuration.pkt` |
+| 03 | [OSI Model](labs/03-osi-model/) | OSI layers and network communication concepts | `OSI Model.pkt` |
+| 04 | [IPv4 Addresses](labs/04-ipv4-addresses/) | IPv4 addressing | `IPv4 Addresses.pkt` |
+| 05 | [Ethernet LAN Switching](labs/05-ethernet-lan-switching/) | Ethernet and Layer 2 switching | `Ethernet LAN Switching.pkt` |
+| 06 | [Static Routes](labs/06-static-routes/) | Static routing and inter-network connectivity | `Configuring Static Routes.pkt` |
+| 07 | [Basic Device Security](labs/07-basic-device-security/) | Device access protection, local users and password configuration | `Basic Device Security.pkt`; `Basic Router Security Configuration.pkt`; `Local Username Password(secret) Database.pkt` |
+| 08 | [Interface Configuration](labs/08-interface-configuration/) | Interface configuration and status | `Interface Configuration.pkt` |
+| 09 | [Troubleshooting Static Routes](labs/09-troubleshooting-static-routes/) | Diagnosing static-routing and reachability issues | `Troubleshooting Static Routes.pkt` |
+| 10 | [Life of a Packet](labs/10-life-of-packet/) | Packet forwarding and end-to-end traffic flow | `Life of a Packet.pkt` |
+| 11 | [VLSM](labs/11-VLSM/) | Variable Length Subnet Masking and address planning | `VLSM.pkt` |
 
 ### 2. Switching and Layer 2 technologies
 
-| # | Lab | Topics / exercises | Files |
+| # | Lab | Topics practiced | Project files |
 |---:|---|---|---|
-| 12 | VLAN Configuration | VLAN creation, assignment, trunking, and router-on-a-stick | [Lab files](labs/12-VLAN/) |
-| 13 | Multilayer Switching | Layer 3 switching and inter-VLAN routing | [Lab files](labs/13-multilayer-switching/) |
-| 14 | DTP and VTP | Dynamic Trunking Protocol and VLAN Trunking Protocol | [Lab files](labs/14-dtp-vtp/) |
-| 15 | Analyzing STP | Spanning Tree operation and topology analysis | [Lab files](labs/15-analyzing-stp/) |
-| 16 | Configuring Spanning Tree | STP configuration and root-bridge behavior | [Lab files](labs/16-configure-spanning-tree/) |
-| 17 | Rapid STP | Rapid Spanning Tree Protocol (RSTP) | [Lab files](labs/17-rapid-stp/) |
-| 18 | EtherChannel | Link aggregation and EtherChannel configuration | [Lab files](labs/18-etherchannel/) |
+| 12 | [VLAN Configuration](labs/12-VLAN/) | VLANs, trunking, trunk encapsulation, router-on-a-stick and SVI inter-VLAN routing | `Inter-VLAN Routing (Router on a Stick).pkt`; `Inter-VLAN Routing (SVI, ROAS).pkt`; `Review Configuration (enable secret, create vlan, port sec).pkt`; `VLAN Configuration Trunk Encapsulation.pkt`; `VLAN Configuration.pkt`; `VLANs.pkt` |
+| 13 | [Multilayer Switching](labs/13-multilayer-switching/) | Layer 3 switching and inter-VLAN routing | `Multilayer Switching.pkt` |
+| 14 | [DTP and VTP](labs/14-dtp-vtp/) | Dynamic Trunking Protocol and VLAN Trunking Protocol | `DTP & VTP.pkt`; `VTP.pkt` |
+| 15 | [Analyzing STP](labs/15-analyzing-stp/) | Spanning Tree behavior and Layer 2 loop prevention | `Analyzing STP.pkt`; `STP.pkt` |
+| 16 | [Configuring Spanning Tree](labs/16-configure-spanning-tree/) | STP configuration and root-bridge behavior | `Configuring Spanning Tree.pkt` |
+| 17 | [Rapid STP](labs/17-rapid-stp/) | Rapid Spanning Tree Protocol (RSTP) | `Rapid STP.pkt` |
+| 18 | [EtherChannel](labs/18-etherchannel/) | Link aggregation and EtherChannel | `EtherChannel-lab.pkt`; `EtherChannel.pkt` |
 
-### 3. Routing and high availability
+### 3. Routing protocols and network redundancy
 
-| # | Lab | Topics / exercises | Files |
+| # | Lab | Topics practiced | Project files |
 |---:|---|---|---|
-| 19 | Floating Static Routes | Backup static routes and route preference | [Lab files](labs/19-floating-static-toutes/) |
-| 20 | Configuring OSPF | Open Shortest Path First routing protocol | [Lab files](labs/20-configuring-ospf/) |
-| 21 | HSRP Configuration | First-hop redundancy and gateway availability | [Lab files](labs/21-HSRP-Config/) |
-| 22 | IPv6 Configuration and Static Routes | IPv6 addressing and static routing | [Lab files](labs/22-Ipv6-Config_Static-Routes/) |
+| 19 | [Floating Static Routes](labs/19-floating-static-toutes/) | Backup static routes and administrative distance | `Floating Static Routes.pkt` |
+| 20 | [OSPF](labs/20-configuring-ospf/) | OSPF configuration, single-area and multi-area routing, OSPFv3 | `Conf_OSPF.pkt`; `Configure_OSPF.pkt`; `Configuring OSPF.pkt`; `OSPF (Multi-Area).pkt`; `OSPF (Single Area).pkt`; `OSPFv3 for IPv6.pkt` |
+| 21 | [HSRP Configuration](labs/21-HSRP-Config/) | First-hop redundancy and gateway availability; STP/HSRP synchronization | `HSRP Configuration.pkt`; `HSRP.pkt`; `STP & HSRP Synchronization.pkt` |
+| 22 | [IPv6 Configuration and Static Routes](labs/22-Ipv6-Config_Static-Routes/) | IPv6 addressing and static routing | `IPv6 Configuration.pkt`; `IPv6 Static Routes.pkt`; `IPv6_Configuration.pkt` |
+| 34 | [BGP](labs/34-BGP/) | Border Gateway Protocol and inter-domain routing concepts | `BGP.pkt` |
+| 36 | [EIGRP](labs/36-EIGRP/) | Enhanced Interior Gateway Routing Protocol | `EIGRP.pkt` |
 
-### 4. Network security, services, and operations
+### 4. Network security and traffic management
 
-| # | Lab | Topics / exercises | Files |
+| # | Lab | Topics practiced | Project files |
 |---:|---|---|---|
-| 23 | Access Control Lists | Standard and extended ACLs | [Lab files](labs/23-ACL/) |
-| 24 | CDP and LLDP | Layer 2 neighbor discovery | [Lab files](labs/24-CDP%20%26%20LLDP/) |
-| 25 | NTP | Network Time Protocol and clock synchronization | [Lab files](labs/25-NTP/) |
-| 26 | DNS | Domain Name System configuration | [Lab files](labs/26-DNS/) |
-| 27 | DHCP | Dynamic Host Configuration Protocol and DHCP snooping | [Lab files](labs/27-DHCP/) |
-| 28 | SNMP | Simple Network Management Protocol | [Lab files](labs/28-SNMP/) |
-| 29 | Syslog | Centralized logging and event messages | [Lab files](labs/29-Syslog/) |
-| 30 | SSH | Secure remote device management | [Lab files](labs/30-SSH/) |
-| 31 | NAT | Static and dynamic Network Address Translation | [Lab files](labs/31-NAT/) |
+| 23 | [Access Control Lists](labs/23-ACL/) | Standard, extended, named, IPv4 and IPv6 ACLs | `Extended ACLs.pkt`; `Extended-ACLs.pkt`; `IPv4 and IPv6 ACLs.pkt`; `Named ACLs.pkt`; `Standard ACLs.pkt`; `Standards ACLs.pkt` |
+| 32 | [QoS and Port Security](labs/32-QoS/) | Quality of Service concepts; switch port-security exercises | `QoS.pkt`; `Port Security.pkt`; `Port Security 2.pkt` |
+| 33 | [SPAN](labs/33-SPAN/) | Switched Port Analyzer and traffic mirroring concepts | `SPAN.pkt` |
 
-### 5. Traffic management
+### 5. Infrastructure services and network operations
 
-| # | Lab | Topics / exercises | Files |
+| # | Lab | Topics practiced | Project files |
 |---:|---|---|---|
-| 32 | QoS | Quality of Service fundamentals and traffic prioritization | [Lab files](labs/32-QoS/) |
+| 24 | [CDP and LLDP](labs/24-CDP%20%26%20LLDP/) | Cisco Discovery Protocol and Link Layer Discovery Protocol | `CDP & LLDP.pkt`; `CDP.pkt` |
+| 25 | [NTP](labs/25-NTP/) | Network Time Protocol and clock synchronization | `NTP lab.pkt`; `NTP-lab.pkt`; `NTP.pkt` |
+| 26 | [DNS](labs/26-DNS/) | Domain Name System | `DNS-lab.pkt`; `DNS.pkt` |
+| 27 | [DHCP](labs/27-DHCP/) | Dynamic Host Configuration Protocol and DHCP snooping | `DHCP Snooping.pkt`; `DHCP-lab.pkt`; `DHCP.pkt` |
+| 28 | [SNMP](labs/28-SNMP/) | Simple Network Management Protocol | `SNMP.pkt` |
+| 29 | [Syslog](labs/29-Syslog/) | Centralized logging and device event messages | `Syslog.pkt` |
+| 30 | [SSH](labs/30-SSH/) | Secure remote device management and SSH line configuration | `SSH lines.pkt`; `SSH.pkt` |
 
-## Learning outcomes
+### 6. NAT and tunneling
 
-Working through these labs provides practical exposure to:
+| # | Lab | Topics practiced | Project files |
+|---:|---|---|---|
+| 31 | [NAT](labs/31-NAT/) | Static NAT, dynamic NAT and Port Address Translation (PAT) | `Dynamic NAT-lab.pkt`; `Dynamic NAT.pkt`; `PAT.pkt`; `Static NAT - lab.pkt`; `Static NAT.pkt` |
+| 35 | [GRE Tunneling](labs/35-GRE/) | Generic Routing Encapsulation and tunnel concepts | `GRE.pkt` |
 
-- Building network topologies and connecting routers, switches, and end devices.
-- Configuring IPv4/IPv6 addressing, subnetting, and VLSM.
-- Implementing VLANs, trunk links, inter-VLAN routing, STP, RSTP, and EtherChannel.
-- Configuring static routes, OSPF, and first-hop redundancy with HSRP.
-- Applying ACLs and securing device management with SSH.
-- Working with infrastructure services such as DHCP, DNS, NTP, SNMP, and Syslog.
-- Understanding NAT, neighbor discovery, and QoS concepts.
+## Skills and concepts covered
+
+The repository contains practice projects related to:
+
+- **Network fundamentals:** OSI model, Ethernet, IPv4/IPv6 addressing, subnetting and VLSM.
+- **Switching:** VLANs, access/trunk ports, DTP, VTP, STP, RSTP, EtherChannel and multilayer switching.
+- **Routing:** Static and floating static routes, OSPF, OSPFv3, EIGRP and BGP.
+- **High availability:** HSRP and its interaction with spanning tree.
+- **Network security:** Device access security, local user databases, ACLs, SSH and port security.
+- **Infrastructure services:** DHCP, DNS, NTP, SNMP and Syslog.
+- **Network operations:** CDP, LLDP, SPAN, troubleshooting and QoS.
+- **Connectivity and translation:** NAT, PAT and GRE tunnels.
 
 ## Getting started
 
 1. Install [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer).
-2. Clone the repository:
+2. Clone this repository:
+
    ```bash
    git clone https://github.com/Hovhannisian-Sahak/cisco-networking-labs.git
    cd cisco-networking-labs
    ```
+
 3. Browse the [lab catalog](#lab-catalog) and open a topic folder.
-4. Open a `.pkt` file in Cisco Packet Tracer.
-5. Inspect the topology and any instructions included in the project.
-6. Save experiments as a separate working copy to keep the repository's original lab files unchanged.
+4. Open a `.pkt` project in Cisco Packet Tracer.
+5. Inspect the topology and experiment with the configuration.
+6. Save your own experiments as separate copies so the original projects remain unchanged.
 
-## Lab verification
+## Verification and troubleshooting
 
-Use Packet Tracer's Realtime and Simulation modes to examine and validate network behavior. Depending on the exercise, useful checks include:
+Use Packet Tracer's **Realtime** and **Simulation** modes to inspect connectivity and protocol behavior. Depending on the device and exercise, useful IOS commands include:
 
-- `show ip interface brief` and `show ipv6 interface brief` — interface status and addressing.
-- `show vlan brief` and `show interfaces trunk` — VLAN and trunk state.
-- `show spanning-tree` and `show etherchannel summary` — Layer 2 redundancy and aggregation.
-- `show ip route` and `show ip ospf neighbor` — routing table and OSPF adjacency.
-- `ping` and `traceroute` — end-to-end reachability and packet path.
+| Command | What it helps verify |
+|---|---|
+| `show ip interface brief` | IPv4 interface addressing and status |
+| `show ipv6 interface brief` | IPv6 interface addressing and status |
+| `show vlan brief` | VLAN membership |
+| `show interfaces trunk` | Trunk operational state |
+| `show spanning-tree` | STP state and root-bridge information |
+| `show etherchannel summary` | EtherChannel status |
+| `show ip route` | IPv4 routing table |
+| `show ipv6 route` | IPv6 routing table |
+| `show ip ospf neighbor` | OSPF neighbor and adjacency state |
+| `show standby brief` | HSRP status |
+| `show access-lists` | ACL entries and match counters |
+| `show ip nat translations` | NAT translations |
+| `ping` / `traceroute` | Reachability and packet path |
 
-Command availability depends on the device model and Packet Tracer version. Record outcomes as verified only after testing the corresponding topology.
+Command support varies by Packet Tracer device model and version. Treat a lab as verified only after testing its expected behavior in the topology.
 
 ## Repository structure
 
@@ -119,23 +143,23 @@ cisco-networking-labs/
 └── labs/
     ├── 01-packet-tracer-introduction/
     ├── 02-connecting-devices/
-    ├── 03-osi-model/
     ├── ...
-    └── 32-QoS/
+    ├── 32-QoS/
+    ├── 33-SPAN/
+    ├── 34-BGP/
+    ├── 35-GRE/
+    └── 36-EIGRP/
 ```
 
-Each lab folder contains its associated Packet Tracer project file(s). The root README serves as the central index, so separate README files are not maintained inside individual lab folders.
+Each numbered folder contains one or more Packet Tracer project files. This root README is the central index for the collection.
 
-## Future directions
+## About this portfolio
 
-Possible next steps for expanding this portfolio include:
+This repository is a work in progress and records hands-on networking practice using Cisco Packet Tracer. It is intended as a practical learning portfolio for developing and demonstrating foundational skills relevant to **network support, NOC, junior network engineering, and infrastructure roles**.
 
-- More complex multi-site enterprise topologies.
-- Integrated scenarios combining VLANs, routing, ACLs, DHCP, and redundancy.
-- Network automation with Ansible and Python.
-- Monitoring and troubleshooting workflows using operational data.
-- More topology diagrams, configuration notes, and verified test results.
+The project files are simulations. They should not be interpreted as production network deployments or as evidence that every scenario has been independently validated.
 
 ---
 
-**Purpose:** A growing, hands-on collection for practicing Cisco networking concepts and documenting practical network engineering skills.
+**Author:** [Hovhannisian Sahak](https://github.com/Hovhannisian-Sahak)  
+**Repository:** [cisco-networking-labs](https://github.com/Hovhannisian-Sahak/cisco-networking-labs)
