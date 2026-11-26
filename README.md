@@ -1,6 +1,6 @@
 # Cisco Networking Labs
 
-A hands-on networking portfolio documenting practical work with **Cisco Packet Tracer**. This repository brings together 36 topic folders covering network fundamentals, Layer 2 switching, IPv4/IPv6 routing, routing protocols, redundancy, infrastructure services, network security, tunneling, monitoring, and traffic management.
+A hands-on networking portfolio documenting practical work with **Cisco Packet Tracer**. This repository brings together 37 topic folders covering network fundamentals, Layer 2 switching, IPv4/IPv6 routing, routing protocols, redundancy, infrastructure services, network security, tunneling, monitoring, and traffic management.
 
 The labs are organized as Packet Tracer `.pkt` projects. The goal is to practice network design, device configuration, verification, and troubleshooting while building a structured reference of networking exercises.
 
@@ -9,7 +9,7 @@ The labs are organized as Packet Tracer `.pkt` projects. The goal is to practice
 | Item | Details |
 |---|---|
 | Platform | Cisco Packet Tracer |
-| Lab folders | 36 |
+| Lab folders | 37 |
 | Project format | `.pkt` |
 | Main areas | Fundamentals, switching, routing, services, security, operations |
 | Documentation | This README is the central lab index |
@@ -56,6 +56,7 @@ Open a topic folder to view its Packet Tracer project files. The file names belo
 | 22 | [IPv6 Configuration and Static Routes](labs/22-Ipv6-Config_Static-Routes/) | IPv6 addressing and static routing | `IPv6 Configuration.pkt`; `IPv6 Static Routes.pkt`; `IPv6_Configuration.pkt` |
 | 34 | [BGP](labs/34-BGP/) | Border Gateway Protocol and inter-domain routing concepts | `BGP.pkt` |
 | 36 | [EIGRP](labs/36-EIGRP/) | Enhanced Interior Gateway Routing Protocol | `EIGRP.pkt` |
+| 37 | [PPP](labs/37-PPP/) | Point-to-Point Protocol fundamentals in a combined routing and WAN configuration exercise; the project filename also references OSPF, EIGRP and BGP | `Configuration Lab (OSPF, EIGRP, BGP, PPP).pkt` |
 
 ### 4. Network security and traffic management
 
@@ -90,7 +91,7 @@ The repository contains practice projects related to:
 
 - **Network fundamentals:** OSI model, Ethernet, IPv4/IPv6 addressing, subnetting and VLSM.
 - **Switching:** VLANs, access/trunk ports, DTP, VTP, STP, RSTP, EtherChannel and multilayer switching.
-- **Routing:** Static and floating static routes, OSPF, OSPFv3, EIGRP and BGP.
+- **Routing and WAN connectivity:** Static and floating static routes, OSPF, OSPFv3, EIGRP, BGP and PPP.
 - **High availability:** HSRP and its interaction with spanning tree.
 - **Network security:** Device access security, local user databases, ACLs, SSH and port security.
 - **Infrastructure services:** DHCP, DNS, NTP, SNMP and Syslog.
@@ -148,7 +149,8 @@ cisco-networking-labs/
     ├── 33-SPAN/
     ├── 34-BGP/
     ├── 35-GRE/
-    └── 36-EIGRP/
+    ├── 36-EIGRP/
+    └── 37-PPP/
 ```
 
 Each numbered folder contains one or more Packet Tracer project files. This root README is the central index for the collection.
